@@ -16,4 +16,10 @@ propane --version # 2.20.pre
 
 Three random moving particles are created (they are restricted to moving in the frame). The display is the outline of an ellipse (circle) that is a circumcircle. That is circle that goes through three points given by the particles position. The color of the circle, changes gradually, apart form being constrained (by the frame) the points also sometimes change direction randomly. Periodically the whole sketch is refreshed.
 
+### Why?
+
+This is very much a taster of what can be done with [propane][propane]
+
+[propane]:https://ruby-processing.github.io/propane/2016/10/30/welcome-to-propane.html
+
 
