@@ -5,7 +5,7 @@
 ```bash
 math_demo
 ```
-Might not work on Windows with the current release of propane, but should work with experimental version
+Might not work on Windows with the current release of propane, but should work (on 64 bit OS) with the experimental version
 
 ```bash
 jgem install propane --pre # spefically only Windows 64 binaries
