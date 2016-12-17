@@ -18,8 +18,9 @@ Three random moving particles are created (they are restricted to moving in the 
 
 ### Why?
 
-This is very much a taster of what can be done with [propane][propane]
+This is very much a taster of what can be done with [propane][propane], a batteries included ruby-wrapper for processing-3.2.3. See more [examples here][examples]
 
+[examples]:https://github.com/ruby-processing/propane-examples
 [propane]:https://ruby-processing.github.io/propane/2016/10/30/welcome-to-propane.html
 
 
